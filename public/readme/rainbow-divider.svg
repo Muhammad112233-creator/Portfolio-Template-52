@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="12" viewBox="0 0 1200 12" role="img" aria-label="Animated rainbow gradient divider">
+  <defs>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff5f6d"/>
+      <stop offset=".19" stop-color="#ffc371"/>
+      <stop offset=".38" stop-color="#f9f871"/>
+      <stop offset=".57" stop-color="#58d68d"/>
+      <stop offset=".76" stop-color="#50b7ee"/>
+      <stop offset="1" stop-color="#aa78f3"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1200 0" to="1200 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="12" rx="6" fill="url(#spectrum)"/>
+</svg>
