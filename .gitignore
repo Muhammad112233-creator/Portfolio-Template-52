@@ -1,0 +1,27 @@
+# Dependencies and build output
+/node_modules
+/.next
+/out
+/build
+/coverage
+
+# Local-only publishing notes (keep these out of the public repository)
+/PRIVATE_PUBLISH_GUIDE.md
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local environment files
+.env
+.env.*
+!.env.example
